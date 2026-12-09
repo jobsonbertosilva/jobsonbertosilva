@@ -31,7 +31,6 @@ Aplicação web interativa para cálculo do IMC com classificação completa e f
 - **🔗 Ao vivo:** https://jobsonbertosilva.github.io/calculadora-IMC/
 - **💻 Código:** https://github.com/jobsonbertosilva/calculadora-IMC
 
-## 📫 Contato
+## Portfólio
 
-- **LinkedIn:**  https://www.linkedin.com/in/jobson-berto/
-- **Email:** jobsonbertosilva@gmail.com
+https://jobsonbertosilva.github.io/Portf-lio/
