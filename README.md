@@ -1,36 +1,27 @@
-# 👋 Olá, eu sou o Jobson Berto
+👋 Olá, eu sou o Jobson Berto
+Desenvolvedor Web Front-End | Full-Stack em formação — HTML, CSS, JavaScript, Node.js e React
 
-### Desenvolvedor Front-End Júnior | HTML, CSS, JavaScript
+🚀 Sobre Mim
+Me chamo Jobson Berto da Silva, tenho 29 anos e moro em Jaboatão dos Guararapes, PE. Estudante de Análise e Desenvolvimento de Sistemas pela Descomplica (UniAmérica), com conclusão prevista para 2027. Trabalho com desenvolvimento web: HTML, CSS e JavaScript no dia a dia, consumindo APIs de verdade. Agora estou na trilha de back-end com Node.js, Express, bancos de dados e deploy em Linux. Busco estágio ou vaga júnior.
 
-## 🚀 Sobre Mim
+🛠️ Linguagens e Tecnologias
+HTML5 · CSS3 · JavaScript · Fetch API · Git/GitHub · GitHub Pages — estudando TypeScript, React, Node.js, Express, MongoDB e MySQL.
 
-Me chamo Jobson Berto da Silva, tenho 29 anos.
-Estudante de Análise e Desenvolvimento de Sistemas pela Descomplica/UniAmérica.
+📂 Meus Projetos
 
-Foco em Front-End com HTML, CSS e JavaScript. Atualmente estudando TypeScript e React para evoluir para Full Stack.
+💱 Conversor de Moedas — cotações em tempo real via API pública, sem chave de acesso, com tratamento de erro e botão pra inverter as moedas.
+Tecnologias: HTML, CSS, JavaScript, Fetch API
+🔗 Ao vivo: https://jobsonbertosilva.github.io/conversor-de-moedas/
+💻 Código: https://github.com/jobsonbertosilva/conversor-de-moedas
+⚖️ Calculadora de IMC — calcula o IMC com classificação da OMS e régua visual colorida mostrando onde você está.
+Tecnologias: HTML, CSS, JavaScript
+🔗 Ao vivo: https://jobsonbertosilva.github.io/calculadora-IMC/
+💻 Código: https://github.com/jobsonbertosilva/calculadora-IMC
+💸 Dashboard de Gastos — registre despesas por categoria e veja o total do mês em gráfico de barras; dados salvos no navegador.
+Tecnologias: HTML, CSS, JavaScript, localStorage
+🔗 Ao vivo: https://jobsonbertosilva.github.io/dashboard-gastos/
+💻 Código: https://github.com/jobsonbertosilva/dashboard-gastos
 
-## 🛠️ Linguagens e Tecnologias
+🌐 Portfólio completo: https://jobsonbertosilva.github.io/Portf-lio/
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-
-## 📂 Meus Projetos
-
-### 1. 💱 Conversor de Moedas
-Aplicação web que consome a API ExchangeRate-API para buscar cotações atualizadas em tempo real.
-- **Tecnologias:** HTML, CSS, JavaScript e Fetch API
-- **🔗 Ao vivo:** https://jobsonbertosilva.github.io/conversor-de-moedas/
-- **💻 Código:** https://github.com/jobsonbertosilva/conversor-de-moedas
-
-### 2. ⚖️ Calculadora de IMC
-Aplicação web interativa para cálculo do IMC com classificação completa e feedback visual por cores.
-- **Tecnologias:** HTML, CSS e JavaScript
-- **🔗 Ao vivo:** https://jobsonbertosilva.github.io/calculadora-IMC/
-- **💻 Código:** https://github.com/jobsonbertosilva/calculadora-IMC
-
-## Portfólio
-
-https://jobsonbertosilva.github.io/Portf-lio/
+📬 Contato: jobsonbertosilva@gmail.com | LinkedIn | GitHub
